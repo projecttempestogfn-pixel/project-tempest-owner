@@ -11,5 +11,12 @@
     "url": "",
     "launch": ""
   },
-  "news": []
+  "news": [
+    {
+      "title": "test",
+      "body": "testing news",
+      "date": "",
+      "url": ""
+    }
+  ]
 }
