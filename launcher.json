@@ -3,6 +3,7 @@
   "discord": "",
   "website": "",
   "version": "13.20",
+  "notes": "",
   "windows": {
     "url": "https://cdn.cbnm.lol/13.20",
     "launch": "FortniteClient-Win64-Shipping.exe"
